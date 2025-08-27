@@ -1,2 +1,1 @@
-# techblog
-codeyad project -techblog
+
